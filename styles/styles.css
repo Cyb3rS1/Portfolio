@@ -1,0 +1,428 @@
+/* CSS variables */
+:root {
+
+  /* colors */
+  --transparent: rgba(255, 255, 255, 0.85);
+  --sage: #a3aaa3;
+  --gray-green: #808780;
+  --luigi-green: #26920b;
+  --moss-green: #4a914a;
+  --muted-green: #6d8c6d;
+  --dark-green: #346334;
+  --light-gray: #e3e3e3;
+  --yellow: #ffd23d;
+  --dark-cotton: #333333;
+  --ash-grey: #545454;
+  --off-black: #1a1a1a;
+  --oak-brown: #7a6e43;
+
+}
+
+/* custom id/class elements and sections */
+
+#navBar {
+
+  transition: box-shadow 0.3s ease;
+
+}
+
+
+.shadow-header {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.container-shadow {
+
+  box-shadow: -10px 10px 3px 0px var(--dark-cotton);
+
+}
+
+.me-gif {
+
+  border-radius: 20px;
+  max-width: 358px;
+
+}
+
+.certCard {
+
+  height: 350px;
+
+}
+
+.certCard.animate {
+
+  animation: bounce 1s ease-in-out; /* Apply bounce animation */
+  animation-iteration-count: 1;
+  animation-delay: 2s;
+  animation-fill-mode: forwards;
+
+}
+
+.firstProjectImg.animate {
+
+  animation: bounce 1s ease-in-out; /* Apply bounce animation */
+  animation-iteration-count: 1;
+  animation-delay: 2s;
+  animation-fill-mode: forwards;
+
+}
+
+.firstBrandingPackagingImg.animate {
+
+  animation: bounce 1s ease-in-out; /* Apply bounce animation */
+  animation-iteration-count: 1;
+  animation-delay: 2s;
+  animation-fill-mode: forwards;
+
+}
+
+.firstSmorgasbordImg.animate {
+
+  animation: bounce 1s ease-in-out; /* Apply bounce animation */
+  animation-iteration-count: 1;
+  animation-delay: 2s;
+  animation-fill-mode: forwards;
+
+}
+
+
+
+@keyframes bounce {
+  0% {
+    transform: translateX(0); /* Starting position */
+  }
+  25% {
+    transform: translateX(-20px); /* First bounce up */
+  }
+  50% {
+    transform: translateX(0); /* First bounce down */
+  }
+  75% {
+    transform: translateX(-20px); /* Second, smaller bounce up */
+  }
+  100% {
+    transform: translateX(0); /* Settling down */
+  }
+
+}
+
+#reachOutBtn {
+
+  font-size: 14px;
+  border-radius: 11px;
+  padding: 14px 20px;
+
+}
+
+#footerPageLinks a {
+
+  font-family: "Silkscreen", sans-serif;
+  color: var(--dark-cotton);
+  line-height: 2;
+
+}
+
+.social-icon {
+
+  width: 25px;
+  margin: auto 10px;
+
+}
+
+#footerSignature {
+
+  width: 173.5px;
+  height: 82.5px;
+
+}
+
+
+
+/* fonts */
+.silkscreen-font {
+  font-family: "Silkscreen", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.prosto-one-font {
+  font-family: "Prosto One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.amiko-regular {
+  font-family: "Amiko", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.amiko-semibold {
+  font-family: "Amiko", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.amiko-bold {
+  font-family: "Amiko", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+/* text styles */
+h1 {
+
+  font-family: "Prosto One", sans-serif;
+  color:var(--moss-green);
+
+}
+
+h2 {
+
+  font-family: "Prosto One", sans-serif;
+  color: var(--dark-cotton);
+
+}
+
+h3 {
+
+  font-family: "Prosto One", sans-serif;
+
+}
+
+h4 {
+
+  font-family: "Prosto One", sans-serif;
+
+}
+
+h5 {
+
+  font-family: "Prosto One", sans-serif;
+
+}
+
+p {
+
+  font-family: "Amiko", sans-serif;
+  font-size: 1em;
+  color: #1d1e20;
+
+}
+
+footer {
+
+  background-color: #f1f1f1;
+
+}
+
+.lead {
+
+  font-family: "Silkscreen", sans-serif;
+  font-size: 1em;
+  color: #808780;
+
+}
+
+/* .small {
+
+  font-family: "Silkscreen", sans-serif;
+
+}
+
+/* frequently used colors */
+.transparent {
+
+  background-color: rgba(255, 255, 255, 0.85);
+
+}
+
+.sage {
+
+  background-color: #a3aaa3;
+
+}
+
+.gray-green {
+
+  background-color: #808780;
+
+}
+
+.gray-green-text {
+
+  color: #808780;
+
+}
+
+.luigi-green-text {
+
+  color: #26920b;
+
+}
+
+.luigi-green {
+
+  background-color: #26920b;
+
+}
+
+.moss-green {
+
+  color: #4a914a;
+
+}
+
+.muted-green {
+
+  background-color: #6d8c6d;
+
+}
+
+.muted-green-text {
+
+  color: #6d8c6d;
+
+}
+
+.dark-green {
+
+  color: #346334;
+
+}
+
+.light-gray {
+
+  background-color: #e3e3e3;
+  
+}
+
+.yellow {
+
+  color: #ffd23d;
+
+}
+
+.dark-text {
+
+  color: #333333;
+
+}
+
+.off-black-text {
+
+  color: #1a1a1a;
+
+}
+
+/* nav stuff */
+/* .navbar {
+
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+
+} */
+
+.custom-carousel-control {
+  width: auto;
+}
+
+.carousel-control-prev.custom-carousel-control {
+  left: -40px; /* push it outside the image area */
+}
+
+.carousel-control-next.custom-carousel-control {
+  right: -40px; /* push it outside the image area */
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-size: 40px 40px;
+  filter: drop-shadow(0 0 5px rgba(0,0,0,0.5));
+}
+
+/* Make Bootstrap carousel arrows gray without adding backgrounds */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  filter: invert(60%) sepia(0%) saturate(0%) hue-rotate(180deg) brightness(90%);
+  /* creates a medium gray tone */
+}
+
+/* Optional hover effect for a bit of feedback */
+.carousel-control-prev-icon:hover,
+.carousel-control-next-icon:hover {
+  filter: invert(40%) sepia(0%) saturate(0%) hue-rotate(180deg) brightness(70%);
+  transition: filter 0.2s ease;
+}
+
+
+.navbar-toggler {
+
+    border: none;
+    color: #4a914a;
+
+}
+
+.navbar-toggler:focus {
+
+    color: #4a914a;
+    box-shadow: none;
+
+}
+
+.nav-link {
+
+    text-align: end;
+    font-family: "Silkscreen", sans-serif;
+    font-size: 18px;
+    color: #4a914a;
+
+}
+
+.navbar-nav .nav-link.active .link-offset-3 {
+
+  color: #346334;
+  
+}
+
+.navbar-nav .nav-link.active {
+
+  color: #346334;
+
+}
+
+.nav-link:hover {
+
+  text-decoration: underline;
+  color: #346334;
+
+}
+
+
+
+
+/* media queries */
+@media (min-width: 768px) {
+
+  .certCard {
+
+    height: 500px;
+
+  }
+
+
+
+}
+
+@media (min-width: 768px) {
+
+  .certImg {
+
+    width: 20%;
+
+
+  }
+
+
+
+}
